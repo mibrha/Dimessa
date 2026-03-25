@@ -1,2 +1,2 @@
 # Dimessa
-Servizio Pubblico in attesa di una dismissione ovvia
+Servizio Pubblico in attesa di una dimissione ovvia
